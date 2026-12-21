@@ -37,8 +37,9 @@
 <aside><strong>+10.94 <small>个百分点</small></strong>
 <p>S1B 在 128 个布局中完成 36 组，基线完成 22 组。<br>配对差值的 95% 置信区间为 +0.78 至 +20.31 个百分点。</p></aside>
 </section>
-<div class="warning"><b>未进入第二轮</b><span>S1B 和 S1C 各错交 2 件，S1D 在转运时出现 1 次越界。</span><a href="#risk">看失败回放</a></div>
-<section class="block" id="results"><div class="between"><h2>同一布局下的任务表现</h2><span>箭头由固定经验基线 E1 指向候选</span></div>
+<div class="warning"><b>S1B 至 S1D 未通过验收</b><span>S1B 和 S1C 各错交 2 件，S1D 在转运时出现 1 次越界。</span><a href="#risk">看失败回放</a></div>
+<a href="recursive.html" class="l5promo"><b>L5 两轮递归验证 · 256 对</b><span>第二批完成 48 → 54 组。R2 仍有 1 次夹带越界，未通过验收。</span><strong>查看结果与 16 段回放 →</strong></a>
+  <section class="block" id="results"><div class="between"><h2>同一布局下的任务表现</h2><span>箭头由固定经验基线 E1 指向候选</span></div>
 <div class="scroll"><table><thead><tr><th>候选</th><th>布局数</th><th>完成组数</th><th>候选完成率</th><th>变化（百分点）</th><th>正确交付件数</th><th>决策循环</th><th>越界</th><th>错件</th></tr></thead><tbody><tr><th>S1B</th><td>128</td><td>22 → 36</td><td><b>28.1%</b></td><td>+10.94</td><td>107 → 119</td><td>95 → 86</td><td>5 → 0</td><td>3 → 2</td></tr><tr><th>S1C</th><td>128</td><td>24 → 32</td><td><b>25.0%</b></td><td>+6.25</td><td>109 → 109</td><td>97 → 89</td><td>1 → 0</td><td>2 → 2</td></tr><tr><th>S1D 试验</th><td>32</td><td>6 → 5</td><td><b>15.6%</b></td><td>-3.12</td><td>27 → 22</td><td>23 → 24</td><td>2 → 1</td><td>0 → 0</td></tr></tbody></table></div>
 <p class="note">每组需交付两件指定零件。三批布局不同，只在各自批次内比较。S1D 每档仅 4 对，用于发现风险。未将历史回归和风险复测计入上表。</p>
 <div class="files"><b>下载逐场数据</b><a href="safety-b.csv" download="safety-b.csv">S1B · 128 对 ↓</a><a href="safety-c.csv" download="safety-c.csv">S1C · 128 对 ↓</a><a href="safety-d.csv" download="safety-d.csv">S1D · 32 对 ↓</a></div>

@@ -28,8 +28,9 @@
 <aside><strong>+29.69 <small>个百分点</small></strong>
 <p>完整候选比基线多完成 38 个任务。<br>配对差值的 95% 置信区间为 +21.09 至 +38.28 个百分点。</p></aside>
 </section>
-<div class="warning"><b>第二轮未启动</b><span>完整候选出现 3 次越界、1 次错交，未通过安全门槛。</span><a href="#risk">查看风险记录</a></div>
-<a href="safety.html" class="l5promo"><b>L5 安全修订 · 288 对验证</b><span>S1B 多完成 14 组，越界从 5 次降至 0 次，仍错交 2 件。</span><strong>查看结果与 6 段回放</strong></a>
+<div class="warning"><b>初版未通过验收</b><span>完整候选出现 3 次越界、1 次错交，未通过安全门槛。</span><a href="#risk">查看风险记录</a></div>
+<a href="recursive.html" class="l5promo"><b>L5 两轮递归验证 · 256 对</b><span>第二批完成 48 → 54 组。R2 仍有 1 次夹带越界，未通过验收。</span><strong>查看结果与 16 段回放 →</strong></a>
+  <a href="safety.html" class="l5promo"><b>L5 安全修订 · 288 对验证</b><span>S1B 多完成 14 组，越界从 5 次降至 0 次，仍错交 2 件。</span><strong>查看结果与 6 段回放</strong></a>
   <section class="block" id="arms">
 <div class="between"><h2>技能文档与行为树消融</h2><span>每组重放同一批 128 个布局</span></div>
 <div class="scroll"><table class="compare5">
@@ -54,7 +55,7 @@
 <div class="scroll"><table class="density"><thead><tr><th>零件数</th><th>固定基线</th><th>仅文档</th><th>仅行为树</th><th>完整候选</th><th>新增 / 丢失</th></tr></thead><tbody id="tiers"></tbody></table></div>
 </section>
 <section class="block" id="risk">
-<div class="between"><h2>为什么没有进入第二轮</h2><span>完整候选 · 三次越界与一次错交</span></div>
+<div class="between"><h2>初版的四次风险事件</h2><span>完整候选 · 三次越界与一次错交</span></div>
 <p>第二件可抓却反复检查的循环从 36 次降到 7 次。完整候选仍有 67 次决策循环，其中反复查库存 26 次、目标或参数未绑定 20 次。以下四个布局触发安全门槛。</p>
 <div class="risks" id="risks"></div>
 </section>

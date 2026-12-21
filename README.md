@@ -1,10 +1,25 @@
 # Harness RSI · 长程遮挡抓取
 
-[实验主页](https://mikajayli.github.io/Rsi_Research/) · [64 组决策边界评测](https://mikajayli.github.io/Rsi_Research/#/boundary) · [L5 配对验证](https://mikajayli.github.io/Rsi_Research/l5.html) · [安全修订与 6 段回放](https://mikajayli.github.io/Rsi_Research/safety.html) · [下载 128 个布局的配对数据](docs/l5-pairs.csv)
+[两轮递归验证与 16 段回放](https://mikajayli.github.io/Rsi_Research/recursive.html) · [实验主页](https://mikajayli.github.io/Rsi_Research/) · [64 组决策边界评测](https://mikajayli.github.io/Rsi_Research/#/boundary) · [L5 配对验证](https://mikajayli.github.io/Rsi_Research/l5.html) · [安全修订与 6 段回放](https://mikajayli.github.io/Rsi_Research/safety.html) · [下载 128 个布局的配对数据](docs/l5-pairs.csv)
 
 当目标被埋在料框里，机器人应该先换视角、移开遮挡件，还是直接抓取？**Harness RSI** 研究 DeepSeek 如何根据动作反馈做出下一步决策，以及可执行经验能否帮助它完成更长的任务。
 
 [![Franka 多零件堆叠仿真，点击进入实验主页](docs/media/overview.webp)](https://mikajayli.github.io/Rsi_Research/)
+
+## 两轮递归验证
+
+同一条 L5 指令要求依次交付两件 19 号零件。每轮 128 对，24 至 80 件分 8 档。两轮重新生成布局，**只在同一批内比较**。评测采用 Isaac Sim CPU PhysX、可见零件真值和编号，模型回执为 `deepseek-flash`。教师只在离线修订时参与。
+
+| 对照与候选 | 完成 / 128 | 完成率变化及 95% 配对区间（百分点） | 正确交付 / 256 | 循环 | 越界 | 错件 |
+|---|---:|---:|---:|---:|---:|---:|
+| 第一批 E1 → S1E | 15 → 42 | +21.09 ［+11.72, +31.25］ | 102 → 130 | 105 → 84 | 1 → 0 | 2 → 0 |
+| 第二批 S1E → R2 | 48 → 54 | +4.69 ［0.00, +9.38］ | 139 → 144 | 74 → 71 | 2 → 1 | 0 → 0 |
+
+S1E 调整了目标绑定、移障和转运检查，通过首批验收。R2 继承 S1E，增加技能受阻后的左侧观察。第二批中 R2 新增 8 次成功，丢失 2 次成功，区间包含 0。两版都在 64-12 夹带邻件越界。**R2 未晋升，S1E 保留为仿真对照，两版均未部署真机。**
+
+另有 57 个开发回归场景，S1E 完成 21 个，R2 完成 22 个。R2 有 1 次邻件侧移越界。固定回归、历史风险复测和开发回归均未计入上表。
+
+[同场景回放](https://mikajayli.github.io/Rsi_Research/recursive.html#videos) · [越界复盘](https://mikajayli.github.io/Rsi_Research/recursive.html#risk) · [第一批 CSV](docs/s1e-paired.csv) · [第二批 CSV](docs/r2-paired.csv) · [全部复核数据](https://mikajayli.github.io/Rsi_Research/recursive.html#downloads)
 
 ## 从两次抓取看决策差异
 
@@ -60,11 +75,11 @@
 - **S1C** 改进遮挡件选择与移障后重评估。两件目标均交付的组数增加，正确交付总件数持平。差值区间为 −3.91 至 +16.41 个百分点。
 - **S1D** 增加局部接触失败记忆和提起路径检查。每档仅 4 对，差值区间为 −18.75 至 +12.50 个百分点，仍观察到转运时掉落越界。
 
-**当前进度**　三版均未通过晋升检查，未启动第二轮。后续重点复核邻件夹带、转运稳定性以及同一状态下反复被拒的动作。以上仅报告仿真结果。
+这三版均未通过验收。后续 S1E 和 R2 的独立配对结果见[两轮递归验证](https://mikajayli.github.io/Rsi_Research/recursive.html)。
 
 ## 浏览与维护
 
-本仓库用于公开展示实验结果，包含静态网页、可下载的配对数据和 156 段仿真视频。训练工程、模型权重、真机配置和 API 密钥不在发布目录中。
+本仓库用于公开展示实验结果，包含静态网页、可下载的配对数据和 172 段仿真视频。训练工程、模型权重、真机配置和 API 密钥不在发布目录中。
 
 - **在线浏览**　打开[实验主页](https://mikajayli.github.io/Rsi_Research/)，无需 GitHub 登录。
 - **离线浏览**　下载并解压完整仓库，保留 `docs/` 的目录结构，再打开 `docs/index.html`。单独复制 HTML 会丢失数据、字体和视频。
