@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#3249be">
+  <meta name="description" content="RSI Research 2.0 长程遮挡抓取仿真任务库。查看 FR3 机械臂在 8 级语言指令与 8 档堆叠数量下的运动轨迹与规划结果。">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="atlas.css">
+  <link rel="stylesheet" href="l5.css">
+  <title>长程遮挡抓取 · RSI Research</title>
+  <script defer src="data.js"></script>
+  <script defer src="overview.js"></script>
+  <script defer src="compact.js"></script>
+  <script defer src="diagnostics.js"></script>
+  <script defer src="frozen.js"></script>
+  <script defer src="frozen_reel.js"></script>
+  <script defer src="boundary.js"></script>
+  <script defer src="atlas.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">跳至内容</a>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#/" aria-label="RSI Research 首页"><img alt="" src="mark.svg">RSI Research</a>
+    <nav aria-label="主导航">
+      <a href="#/" id="nav-home">总览</a>
+      <a href="l5.html">L5 验证</a>
+      <a href="#/boundary" id="nav-boundary">决策边界</a>
+      <a href="#/matrix" id="nav-matrix">历史矩阵</a>
+      <a href="#/compare" id="nav-compare">对比</a>
+      <button type="button" data-do="info">说明</button>
+    </nav>
+    <button type="button" class="search-open" data-do="search" aria-label="搜索任务"><span data-icon="search"></span><span>搜索任务</span><kbd>/</kbd></button>
+  </div>
+</header>
+<main id="content" class="wrap" tabindex="-1"><noscript>请在浏览器设置中启用 JavaScript 以查看仿真视频与任务目录。</noscript>
+  <p id="loading" role="status" style="margin:3rem auto">正在载入任务与视频…</p>
+</main>
+<script>window.addEventListener('load',function(){
+ var statusText=document.getElementById('loading');
+ if(statusText)statusText.textContent='任务库加载失败，请刷新页面，或用新版 Chrome、Edge、Safari 打开。';
+});</script>
+<footer><div class="wrap footer-inner">
+  <span>RSI Research 2.0 <i></i> Isaac Lab 仿真任务库</span>
+  <span>Inter <i></i> 中文字体 <a href="https://hyperos.mi.com/font/download" target="_blank" rel="noreferrer">MiSans</a> <i></i> JetBrains Mono</span>
+</div></footer>
+<dialog aria-labelledby="dialog-title" id="modal"></dialog>
+<div class="toast" role="status"></div>
+</body>
+</html>

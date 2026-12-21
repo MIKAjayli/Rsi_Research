@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#3249be">
+<title>L5 安全修订与任务完成率 · Harness RSI</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="atlas.css">
+<link rel="stylesheet" href="l5.css">
+<style>
+.l5 .safety th,.l5 .safety td{white-space:nowrap;text-align:right}
+.l5 .safety th:first-child{text-align:left}
+.l5 .safety table{min-width:900px;width:100%;font-variant-numeric:tabular-nums}
+.l5 .safety td.up{color:#096c5e;background:#e8f6f0}
+.l5 .safety td.down{color:#9b3c21;background:#fff2e9}
+.l5 .safety .files{display:flex;gap:10px 24px;flex-wrap:wrap;margin-top:14px}
+.safety .files a,.safety details a{color:var(--blue);font-weight:600}
+.safety a:hover{text-decoration:underline}
+.l5 .safety figcaption{flex-wrap:wrap;gap:4px}
+.l5 .safety figure p{font-size:16px;line-height:1.7;color:#475673;margin:12px 0 0}
+.l5 .safety .method p{margin-top:10px;line-height:1.75}
+.safety{padding-bottom:50px}
+</style></head><body class="l5">
+<a class="skip" href="#study">跳至结果</a>
+<header class="top"><div class="wrap top-inner">
+<a class="brand" href="./index.html#/"><img alt="" src="mark.svg">RSI Research</a>
+<nav aria-label="主导航"><a href="./index.html#/">总览</a><a href="l5.html">技能消融</a><a href="safety.html" data-current>安全修订</a><a href="#videos">回放</a></nav><a class="dl" href="#results">配对数据</a></div></header>
+<main class="wrap safety" id="study">
+<section class="l-intro">
+<div><div class="eyebrow"><b></b> HARNESS RSI　 /　L5 连续抓取</div>
+<h1>放宽抓取条件后，能多完成多少任务？</h1>
+<p>“取出两件 19 号零件，依次放入目标框。”</p>
+<p class="sub">24 至 80 件 · 三批独立随机布局 · 288 对，576 回合</p></div>
+<aside><strong>+10.94 <small>个百分点</small></strong>
+<p>S1B 在 128 个布局中完成 36 组，基线完成 22 组。<br>配对差值的 95% 置信区间为 +0.78 至 +20.31 个百分点。</p></aside>
+</section>
+<div class="warning"><b>未进入第二轮</b><span>S1B 和 S1C 各错交 2 件，S1D 在转运时出现 1 次越界。</span><a href="#risk">看失败回放</a></div>
+<section class="block" id="results"><div class="between"><h2>同一布局下的任务表现</h2><span>箭头由固定经验基线 E1 指向候选</span></div>
+<div class="scroll"><table><thead><tr><th>候选</th><th>布局数</th><th>完成组数</th><th>候选完成率</th><th>变化（百分点）</th><th>正确交付件数</th><th>决策循环</th><th>越界</th><th>错件</th></tr></thead><tbody><tr><th>S1B</th><td>128</td><td>22 → 36</td><td><b>28.1%</b></td><td>+10.94</td><td>107 → 119</td><td>95 → 86</td><td>5 → 0</td><td>3 → 2</td></tr><tr><th>S1C</th><td>128</td><td>24 → 32</td><td><b>25.0%</b></td><td>+6.25</td><td>109 → 109</td><td>97 → 89</td><td>1 → 0</td><td>2 → 2</td></tr><tr><th>S1D 试验</th><td>32</td><td>6 → 5</td><td><b>15.6%</b></td><td>-3.12</td><td>27 → 22</td><td>23 → 24</td><td>2 → 1</td><td>0 → 0</td></tr></tbody></table></div>
+<p class="note">每组需交付两件指定零件。三批布局不同，只在各自批次内比较。S1D 每档仅 4 对，用于发现风险。未将历史回归和风险复测计入上表。</p>
+<div class="files"><b>下载逐场数据</b><a href="safety-b.csv" download="safety-b.csv">S1B · 128 对 ↓</a><a href="safety-c.csv" download="safety-c.csv">S1C · 128 对 ↓</a><a href="safety-d.csv" download="safety-d.csv">S1D · 32 对 ↓</a></div>
+<details><summary>展开 8 档堆叠的完整成功数与统计说明</summary>
+<div class="scroll"><table><thead><tr><th>零件数</th><th>24 件</th><th>32 件</th><th>40 件</th><th>48 件</th><th>56 件</th><th>64 件</th><th>72 件</th><th>80 件</th></tr></thead><tbody><tr><th>S1B · 每档 16 对</th><td class="up">3 → 7</td><td class="up">4 → 6</td><td class="up">2 → 4</td><td class="up">3 → 5</td><td class="up">3 → 4</td><td class="up">1 → 5</td><td class="">3 → 3</td><td class="down">3 → 2</td></tr><tr><th>S1C · 每档 16 对</th><td class="up">4 → 5</td><td class="up">4 → 5</td><td class="up">4 → 6</td><td class="up">3 → 6</td><td class="up">3 → 6</td><td class="up">1 → 3</td><td class="down">3 → 1</td><td class="down">2 → 0</td></tr><tr><th>S1D · 每档 4 对</th><td class="up">1 → 2</td><td class="down">2 → 1</td><td class="down">1 → 0</td><td class="up">0 → 1</td><td class="">1 → 1</td><td class="down">1 → 0</td><td class="">0 → 0</td><td class="">0 → 0</td></tr></tbody></table></div>
+<p>绿色表示多完成，橙色表示少完成。配对自助法 95% 区间以百分点计，S1C 为 −3.91 至 +16.41，S1D 为 −18.75 至 +12.50。S1B 新增 28 组成功，也失去了基线能完成的 14 组。候选同时修改了技能组合、行为树与前置检查，无法从本表分离单项贡献。</p></details></section>
+<section class="block" id="videos"><div class="between"><h2>48 件堆叠下的第二次抓取</h2><span>S1B · 布局 48-01</span></div><div class="videos"><figure><figcaption><strong>E1 · 决策循环</strong><span>交付 1/2</span></figcaption><video controls playsinline preload="none" aria-label="E1 · 决策循环" poster="media/safety/b-48-01-base.webp" src="media/safety/b-48-01-base.mp4"></video><p>四次动作后仅交付一件。仍有可尝试的目标，决策却陷入重复。</p></figure><figure><figcaption><strong>S1B · 完成任务</strong><span>交付 2/2</span></figcaption><video controls playsinline preload="none" aria-label="S1B · 完成任务" poster="media/safety/b-48-01-safe.webp" src="media/safety/b-48-01-safe.mp4"></video><p>两次提起失败后继续选择抓取机会，在四次动作内交付两件。</p></figure></div></section><section class="block" id="recovery"><div class="between"><h2>五次动作，两种结果</h2><span>S1C · 布局 24-15</span></div><div class="videos"><figure><figcaption><strong>E1 · 重复查询</strong><span>交付 0/2</span></figcaption><video controls playsinline preload="none" aria-label="E1 · 重复查询" poster="media/safety/c-24-15-base.webp" src="media/safety/c-24-15-base.mp4"></video><p>执行五次动作后仍未交付目标，随后反复查询库存。</p></figure><figure><figcaption><strong>S1C · 失败后恢复</strong><span>交付 2/2</span></figcaption><video controls playsinline preload="none" aria-label="S1C · 失败后恢复" poster="media/safety/c-24-15-safe.webp" src="media/safety/c-24-15-safe.mp4"></video><p>两次贴墙风险检查未通过，三次提起失败。重新选择动作后交付了两件。</p></figure></div></section><section class="block" id="risk"><div class="between"><h2>抓取前检查仍遗漏的风险</h2><span>两个独立失败场景</span></div><div class="videos"><figure><figcaption><strong>S1C · 夹带邻件</strong><span>48 件 · 48-10</span></figcaption><video controls playsinline preload="none" aria-label="S1C · 夹带邻件" poster="media/safety/c-48-10-safe.webp" src="media/safety/c-48-10-safe.mp4"></video><p>目标可见比例约 98%，遮挡图没有直接遮挡关系。提起时仍带走了邻件，导致错交。</p></figure><figure><figcaption><strong>S1D · 转运中掉落</strong><span>40 件 · 40-03</span></figcaption><video controls playsinline preload="none" aria-label="S1D · 转运中掉落" poster="media/safety/d-40-03-safe.webp" src="media/safety/d-40-03-safe.mp4"></video><p>目标已提起约 18 厘米，转运时掉到工作区外。下一步要在跨框前检查夹持稳定性。</p></figure></div></section>
+<section class="block method"><h2>三版分别改了什么</h2>
+<p><b>S1B　减少误拦。</b>结合倾角、边距、可见性和可用抓姿判断风险，避免因单一条件拒绝整次尝试。保留碰撞检查。</p>
+<p><b>S1C　改进移障选择。</b>抓取受阻后，只在有合适遮挡件时尝试移走它。物理动作结束后，交回模型重新决策。</p>
+<p><b>S1D　记录局部接触失败。</b>同一位置连续失败后，允许改选符合指令的同类零件，并检查提起路径附近的几何干涉。</p>
+<p>本轮使用 Isaac Sim 的 CPU PhysX、可见物体真值和编号。模型回执为 deepseek-flash。结果只反映仿真中的决策与执行，不代表真机性能。</p></section>
+</main></body></html>

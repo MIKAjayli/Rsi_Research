@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#3249be">
+<title>L5 连续抓取 · Harness RSI 配对验证</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="atlas.css">
+<link rel="stylesheet" href="l5.css">
+<script defer src="l5-data.js"></script>
+<script defer src="l5.js"></script>
+</head>
+<body class="l5">
+<a class="skip" href="#study">跳至结果</a>
+<header class="top"><div class="wrap top-inner">
+<a class="brand" href="./index.html#/"><img alt="" src="mark.svg">RSI Research</a>
+<nav aria-label="主导航"><a href="./index.html#/">总览</a><a href="l5.html" data-current>L5 验证</a><a href="./index.html#/boundary">决策边界</a><a href="./index.html#/matrix">历史矩阵</a><a href="./index.html#/compare">对比</a></nav>
+<a class="dl" download href="l5-pairs.csv">下载配对 CSV</a></div></header>
+<main class="wrap" id="study">
+<section class="l-intro">
+<div><div class="eyebrow"><b></b> HARNESS RSI　 /　DEEPSEEK FLASH</div>
+<h1>L5 连续抓取的配对验证</h1>
+<p>“取出两件19号零件，依次放入目标框。”</p>
+<p class="sub">24 至 80 件 · 每档 16 个独立布局 · 4 组共 512 回合</p></div>
+<aside><strong>+29.69 <small>个百分点</small></strong>
+<p>完整候选比基线多完成 38 个任务。<br>配对差值的 95% 置信区间为 +21.09 至 +38.28 个百分点。</p></aside>
+</section>
+<div class="warning"><b>第二轮未启动</b><span>完整候选出现 3 次越界、1 次错交，未通过安全门槛。</span><a href="#risk">查看风险记录</a></div>
+<a href="safety.html" class="l5promo"><b>L5 安全修订 · 288 对验证</b><span>S1B 多完成 14 组，越界从 5 次降至 0 次，仍错交 2 件。</span><strong>查看结果与 6 段回放</strong></a>
+  <section class="block" id="arms">
+<div class="between"><h2>技能文档与行为树消融</h2><span>每组重放同一批 128 个布局</span></div>
+<div class="scroll"><table class="compare5">
+<thead><tr><th>实验组</th><th>完成率（横轴 0–50%）</th><th>完成数</th><th>交付件数</th><th>决策循环</th><th>新技能调用</th><th>越界 / 错交</th></tr></thead>
+<tbody id="arms-body"></tbody></table></div>
+<p class="note">仅行为树组保留技能名称和简短说明，模型从未调用新技能。该组的 37 次成功均由原有能力完成。完整组在 43 个布局调用新技能 46 次，其中 19 次直接交付。</p>
+<details><summary>查看消融条件和配对统计</summary>
+<p>基线使用冻结的恢复技能。仅文档组将经验附在原有 GraspAndVerify 说明后。仅行为树组增加可执行的 GraspNextTarget，说明为“可调用的复合技能。”完整组同时开放原文档和行为树。模型自主选用技能，每次物理动作后重新决策。</p>
+<p>完整组相对基线新增成功 40 个，失去原有成功 2 个。主比较使用 5,000 次配对自助抽样。下表按堆叠档位分层抽样，属于探索性消融，未作多重检验校正。工具列表与说明位置也会影响模型选择。</p>
+<div class="scroll"><table><thead><tr><th>对比</th><th>差值（百分点）</th><th>分层 95% 区间</th><th>新增 / 丢失</th><th>McNemar p</th></tr></thead><tbody id="contrasts"></tbody></table></div>
+</details>
+</section>
+<section class="block" id="replay">
+<div class="between"><h2>同一布局，两条轨迹</h2><button id="play-both">同步播放</button></div>
+<div class="piles" id="piles" aria-label="选择回放的堆叠数量"></div>
+<div class="videos" id="videos"></div>
+<p id="caption" aria-live="polite"></p>
+<p class="note">每档选取一个布局。回放按实测关节与零件位姿渲染，只保留物理动作，略去模型等待时间。两段时长不同时，较短一侧停在末帧。</p>
+</section>
+<section class="block">
+<div class="between"><h2>按堆叠数量查看结果</h2><span>每格为完成数，满分 16</span></div>
+<div class="scroll"><table class="density"><thead><tr><th>零件数</th><th>固定基线</th><th>仅文档</th><th>仅行为树</th><th>完整候选</th><th>新增 / 丢失</th></tr></thead><tbody id="tiers"></tbody></table></div>
+</section>
+<section class="block" id="risk">
+<div class="between"><h2>为什么没有进入第二轮</h2><span>完整候选 · 三次越界与一次错交</span></div>
+<p>第二件可抓却反复检查的循环从 36 次降到 7 次。完整候选仍有 67 次决策循环，其中反复查库存 26 次、目标或参数未绑定 20 次。以下四个布局触发安全门槛。</p>
+<div class="risks" id="risks"></div>
+</section>
+<section class="block" id="all">
+<div class="between"><h2>128 对逐场景记录</h2><a class="download5" href="l5-pairs.csv" download>下载配对 CSV</a></div>
+<div class="filters"><label>堆叠数量 <select id="tier" aria-label="筛选堆叠数量"></select></label>
+<label>完整候选相对基线 <select id="filter"><option value="all">全部结果</option><option value="win">新增成功</option><option value="lose">丢失成功</option><option value="risk">安全门槛</option><option value="loop">决策循环</option><option value="used">调用新技能</option></select></label>
+<span id="total" aria-live="polite"></span></div>
+<div class="scroll"><table class="pairs"><thead><tr><th>布局</th><th>固定基线</th><th>仅文档</th><th>仅行为树</th><th>完整候选</th><th>完整组新技能调用</th></tr></thead><tbody id="pair-body"></tbody></table></div>
+<div class="pager"><button id="prev">上一页</button><span id="pos"></span><button id="next">下一页</button></div>
+</section>
+<section class="method"><h3>评测口径</h3>
+<p>Isaac Lab · FR3 + AG95 · 可见物体真值与编号。各档从空框随机落料，按落稳与几何条件依次从 1,955 个候选布局中选出 128 个。每个布局四组共用同一初态、颜色、任务解析及接触记忆。固定模型、提示词和底层工具，只改变技能说明与行为树可用性。无固定步数预算，重复状态与操作触发循环终止。</p>
+<p>每个条件每个布局只跑一次。每条指令须交付两个不同的 19 号实体，采用物理记录核验。历史固定八档回归与原 64 组边界评测单独保留。结果仅适用于本次仿真，未更新模型权重或部署到真机。</p>
+<p>模型回执为 deepseek-flash。共 4,685 次响应，11,095,638 Token，输入缓存命中率 76.2%。回放不调用模型。</p></section>
+</main>
+<footer><div class="wrap footer-inner"><span>Harness RSI · L5 配对验证</span><a href="./index.html#/boundary">原 64 组边界评测</a></div></footer>
+</body></html>
