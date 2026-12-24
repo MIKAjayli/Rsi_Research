@@ -1,5 +1,7 @@
 # Harness RSI · 长程遮挡抓取
 
+[仿真 · E3 失败样本与近似正常对照 · 未晋升](docs/experiments/e3-gpu-01/index.html)
+
 [仿真 · E2 抓取技能与风险检查解耦 · 未晋升](docs/experiments/e2-gpu-01/index.html)
 
 [仿真 · E1 首件选择与后续恢复 · 诊断实验](docs/experiments/e1-core-01/index.html)
