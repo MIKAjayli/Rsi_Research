@@ -1,5 +1,7 @@
 # Harness RSI · 长程遮挡抓取
 
+[仿真 · Replica 02 同型抓取的失败记忆与试规划复验 · 未晋升](docs/experiments/replica-gpu-02/index.html)
+
 [仿真 · Confirm 02 复位重叠故障与四组完整计分 · 诊断实验](docs/experiments/confirm-gpu-02/index.html)
 
 [仿真 · Route 02 同型号试规划与移障选择（已撤回性能结论） · 未晋升](docs/experiments/route-gpu-02/index.html)

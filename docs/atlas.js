@@ -194,6 +194,7 @@ function home(){
     </div>
     <div class="reel-slot"></div>
   </section>
+  <a href="experiments/replica-gpu-02/" class="l5promo"><b>Replica 02 同型抓取的失败记忆与试规划复验</b><span>配对仿真整单安全完成 · 64 个样本/组 · 未晋升</span></a>
   <a href="experiments/confirm-gpu-02/" class="l5promo"><b>Confirm 02 复位重叠故障与四组完整计分</b><span>物理复位故障归档 · 64 个样本/组 · 诊断实验</span></a>
   <a href="experiments/route-gpu-02/" class="l5promo"><b>Route 02 同型号试规划与移障选择（已撤回性能结论）</b><span>物理复位故障归档 · 64 个样本/组 · 未晋升</span></a>
   <a href="experiments/vision-gpu-02/" class="l5promo"><b>Vision 02 深度校正与闭环交付</b><span>仿真图像与执行对照 · 6 个样本/组 · 未晋升</span></a>
