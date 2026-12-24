@@ -194,6 +194,7 @@ function home(){
     </div>
     <div class="reel-slot"></div>
   </section>
+  <a href="experiments/e4-gpu-01/" class="l5promo"><b>E4 三代继承与失败候选拒绝</b><span>配对仿真整单安全完成 · 12 个样本/组 · 未晋升</span></a>
   <a href="experiments/e3-gpu-01/" class="l5promo"><b>E3 失败样本与近似正常对照</b><span>配对仿真整单安全完成 · 24 个样本/组 · 未晋升</span></a>
   <a href="experiments/e2-gpu-01/" class="l5promo"><b>E2 抓取技能与风险检查解耦</b><span>开发集整单安全完成 · 57 个样本/组 · 未晋升</span></a>
   <a href="experiments/e1-core-01/" class="l5promo"><b>E1 首件选择与后续恢复</b><span>57 个开发布局，AA、AB、BA、BB 分别安全完成 18、21、19、25 单。BA 与 BB 在同一布局越界。</span><strong>查看交叉对照 →</strong></a>
