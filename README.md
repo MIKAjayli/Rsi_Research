@@ -1,5 +1,7 @@
 # Harness RSI · 长程遮挡抓取
 
+[仿真 · E2 抓取技能与风险检查解耦 · 未晋升](docs/experiments/e2-gpu-01/index.html)
+
 [仿真 · E1 首件选择与后续恢复 · 诊断实验](docs/experiments/e1-core-01/index.html)
 
 在 57 个开发布局上按首件交付边界切换策略。AA、AB、BA、BB 分别完成 18、21、19、25 单。BA 与 BB 在同一布局首次抓取时越界。另有两种各 8 个布局的任务对照。三组 GPU 首轮回放均未加速，跨后端复位未达标，主实验保留 CPU PhysX。结果仅用于离线诊断。
