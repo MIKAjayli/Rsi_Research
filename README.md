@@ -1,5 +1,7 @@
 # Harness RSI · 长程遮挡抓取
 
+[仿真 · E6 仿真 RGB-D 感知与任务长度 · 未晋升](docs/experiments/e6-gpu-01/index.html)
+
 [仿真 · E5 自修订与教师建议 · 未晋升](docs/experiments/e5-gpu-01/index.html)
 
 [仿真 · E4 三代继承与失败候选拒绝 · 未晋升](docs/experiments/e4-gpu-01/index.html)
