@@ -194,6 +194,7 @@ function home(){
     </div>
     <div class="reel-slot"></div>
   </section>
+  <a href="experiments/e1-core-01/" class="l5promo"><b>E1 首件选择与后续恢复</b><span>57 个开发布局，AA、AB、BA、BB 分别安全完成 18、21、19、25 单。BA 与 BB 在同一布局越界。</span><strong>查看交叉对照 →</strong></a>
   <a href="recursive.html" class="l5promo"><b>L5 两轮递归验证 · 256 对</b><span>第二批完成 48 → 54 组。R2 仍有 1 次夹带越界，未通过验收。</span><strong>查看结果与 16 段回放 →</strong></a>
   <a href="safety.html" class="l5promo"><b>L5 安全修订 · 288 对验证</b><span>S1B 多完成 14 组，越界从 5 次降至 0 次，仍错交 2 件。</span><strong>查看结果与 6 段回放</strong></a>
   <a href="l5.html" class="l5promo"><b>L5 连续抓取 · 128 对验证</b><span>成功率从 7.8% 升至 37.5%。3 次越界、1 次错交，初版未通过验收。</span><strong>查看消融与回放</strong></a>

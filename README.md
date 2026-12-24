@@ -1,5 +1,11 @@
 # Harness RSI · 长程遮挡抓取
 
+[仿真 · E1 首件选择与后续恢复 · 诊断实验](docs/experiments/e1-core-01/index.html)
+
+在 57 个开发布局上按首件交付边界切换策略。AA、AB、BA、BB 分别完成 18、21、19、25 单。BA 与 BB 在同一布局首次抓取时越界。另有两种各 8 个布局的任务对照。三组 GPU 首轮回放均未加速，跨后端复位未达标，主实验保留 CPU PhysX。结果仅用于离线诊断。
+
+[在线交叉对照](https://mikajayli.github.io/Rsi_Research/experiments/e1-core-01/) · [292 条脱敏记录](docs/experiments/e1-core-01/scenarios.csv) · [后端测速](docs/experiments/e1-core-01/backend.csv) · [并行吞吐](docs/experiments/e1-core-01/scaling.csv)
+
 [两轮递归验证与 16 段回放](https://mikajayli.github.io/Rsi_Research/recursive.html) · [实验主页](https://mikajayli.github.io/Rsi_Research/) · [64 组决策边界评测](https://mikajayli.github.io/Rsi_Research/#/boundary) · [L5 配对验证](https://mikajayli.github.io/Rsi_Research/l5.html) · [安全修订与 6 段回放](https://mikajayli.github.io/Rsi_Research/safety.html) · [下载 128 个布局的配对数据](docs/l5-pairs.csv)
 
 当目标被埋在料框里，机器人应该先换视角、移开遮挡件，还是直接抓取？**Harness RSI** 研究 DeepSeek 如何根据动作反馈做出下一步决策，以及可执行经验能否帮助它完成更长的任务。
