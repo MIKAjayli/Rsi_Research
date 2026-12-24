@@ -194,6 +194,7 @@ function home(){
     </div>
     <div class="reel-slot"></div>
   </section>
+  <a href="experiments/route-gpu-02/" class="l5promo"><b>Route 02 同型号试规划与移障选择</b><span>配对仿真整单安全完成 · 64 个样本/组 · 未晋升</span></a>
   <a href="experiments/vision-gpu-02/" class="l5promo"><b>Vision 02 深度校正与闭环交付</b><span>仿真图像与执行对照 · 6 个样本/组 · 未晋升</span></a>
   <a href="experiments/e6-gpu-01/" class="l5promo"><b>E6 仿真 RGB-D 感知与任务长度</b><span>配对仿真整单安全完成 · 6 个样本/组 · 未晋升</span></a>
   <a href="experiments/e5-gpu-01/" class="l5promo"><b>E5 自修订与教师建议</b><span>配对仿真整单安全完成 · 32 个样本/组 · 未晋升</span></a>

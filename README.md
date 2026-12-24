@@ -1,5 +1,7 @@
 # Harness RSI · 长程遮挡抓取
 
+[仿真 · Route 02 同型号试规划与移障选择 · 未晋升](docs/experiments/route-gpu-02/index.html)
+
 [仿真 · Vision 02 深度校正与闭环交付 · 未晋升](docs/experiments/vision-gpu-02/index.html)
 
 [仿真 · E6 仿真 RGB-D 感知与任务长度 · 未晋升](docs/experiments/e6-gpu-01/index.html)

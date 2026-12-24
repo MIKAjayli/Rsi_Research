@@ -1,0 +1,17 @@
+﻿arm,unit,passed,outside,wrong,loop
+F,unit-001,0,0,0,1
+F,unit-002,0,0,0,0
+F,unit-003,0,1,0,0
+F,unit-004,0,0,0,1
+Q,unit-001,0,0,0,1
+Q,unit-002,0,0,0,1
+Q,unit-003,0,0,0,1
+Q,unit-004,0,0,0,0
+R,unit-001,0,1,0,0
+R,unit-002,0,0,0,1
+R,unit-003,0,0,0,0
+R,unit-004,0,0,0,0
+Shadow,unit-001,0,0,0,1
+Shadow,unit-002,0,0,0,1
+Shadow,unit-003,0,0,0,1
+Shadow,unit-004,0,0,0,1
