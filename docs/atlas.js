@@ -180,20 +180,10 @@ function initPlayer(c,home=false) {
   if(!reduceMotion)play();
 }
 function home(){
-  document.title='DeepSeek 决策边界 · 长程遮挡抓取';
-  page.innerHTML=`<section class="hero">
-    <div class="lead">
-      ${intro('冻结版 V1　/　64 组边界评测')}
-      <h1>长程遮挡抓取</h1>
-      <p>DeepSeek 根据语言指令调度 FR3 机械臂。观察它如何选择目标、移开遮挡物，以及遇到抓取失败时如何决策。</p>
-      <div class="stats"><div><strong>${passed}/${scored.length}</strong>成功 / 计分</div><div><strong>${count(scored,'delivered')}/${count(scored,'required')}</strong>正确交付</div><div><strong>${loops}</strong>决策循环</div></div>
-      <div class="lead-buttons">
-        <a href="${vLink(vHero)}" class="primary">${icon('play',15)}观看 L${vHero.level} 回放</a>
-        <a class="matrix-link" href="#/boundary">全部明细${icon('right',17)}</a>
-      </div>
-    </div>
-    <div class="reel-slot"></div>
-  </section>
+  document.title='Harness RSI · 长程遮挡抓取研究';
+  page.innerHTML=`<div class="story"><div class="leadbox"><div><div class="ey">HARNESS RSI　 /　 长程遮挡抓取</div><h1>抓到第一件之后，<br>如何完成整单？</h1><p>机械臂要从杂乱料箱中连续取出两件同型号零件。第一抓可能挡住下一件，也可能为它腾出空间。我们检验了提前预测后续结果，能否让机器人完成更多订单。</p></div>
+ <div class="plot"><div class="ey">E11　 /　 100 对新布局 · 整单通过率</div><div class="pair">前瞻排序 L <strong>42%</strong></div><div class="bar"><i style="width:42%"></i></div><div class="pair">固定策略 Q（试规划与失败记忆）<strong>43%</strong></div><div class="bar"><i style="width:43%;background:#b4cafa"></i></div><small>差值 −1 个百分点，95% 区间 −8 至 +5。<br>尚无证据表明前瞻排序能稳定提高整单通过率。</small></div></div>
+ <h2>三项方法分别解决什么问题？</h2><div class="paths"><div class="path"><div class="ey">01　反事实失败归因</div><h3>第二件没抓到，错在哪一步？</h3><p>从同一布局重放，分别更换首件目标和交付后的移障顺序，区分前序选择与后续恢复的影响。</p><div class="proof"><strong>29 对同状态分支，成败均未改变</strong>只在一个开发布局观察到更换首件选择救回整单。</div><div class="links"><a href="experiments/e7-gpu-03/">E7 分支实验 ↗</a></div></div><div class="path"><div class="ey">02　前瞻式抓取规划</div><h3>先抓哪件，更有利于完成整单？</h3><p>用两种首选产生的后续结果训练评分器，再与只看当前可抓性的规则、固定策略和丢弃评分的对照比较。</p><div class="proof"><strong>优先选中被拒目标的次数从 8 降至 0</strong>仅在两个候选都可行时改选。32 对补测中，修正版与固定策略各完成 14 单。排序改善未带来明确整单收益。</div><div class="links"><a href="experiments/e8-gpu-03/">E8 排序消融 ↗</a><a href="experiments/e11-gpu-03/">E11 独立复验 ↗</a></div></div><div class="path"><div class="ey">03　风险感知技能演化</div><h3>失败经验能否变成更好的技能？</h3><p>让学生模型修改恢复时机与风险判断，对照独立修订和联合修订。再比较继承父版与每轮重新搜索。</p><div class="proof"><strong>3 轮提案，0 / 6 获接纳</strong>六次都提出相同参数。保留版本没有变化，尚不能证明持续进化。</div><div class="links"><a href="experiments/e9-gpu-03/">E9 解耦对照 ↗</a><a href="experiments/e10-gpu-03/">E10 演化曲线 ↗</a></div></div></div><p class="limit"><b>验证边界　</b>以上均为仿真结果。换用仿真 RGB-D 图像后，两种策略各完成 0/6 单，深度校正后各完成 1/6 单。真机尚未验证。</p></div><details class="history"><summary>实验档案 · 全部轮次、历史对照与数据下载</summary>
   <a href="experiments/e8-gpu-03/" class="l5promo"><b>E8 · 前瞻式抓取规划的独立检验</b><span>配对仿真整单验收 · 20 个样本/组 · 未晋升</span></a>
   <a href="experiments/e10-gpu-03/" class="l5promo"><b>E10 · 多轮技能修订的继承与重启对照</b><span>配对仿真整单验收 · 16 个样本/组 · 未晋升</span></a>
   <a href="experiments/e7-gpu-03/" class="l5promo"><b>E7 · 首件选择与交付后恢复的分支实验</b><span>配对仿真整单验收 · 12 个样本/组 · 诊断实验</span></a>
@@ -212,6 +202,19 @@ function home(){
   <a href="recursive.html" class="l5promo"><b>L5 两轮递归验证 · 256 对</b><span>第二批完成 48 → 54 组。R2 仍有 1 次夹带越界，未通过验收。</span><strong>查看结果与 16 段回放 →</strong></a>
   <a href="safety.html" class="l5promo"><b>L5 安全修订 · 288 对验证</b><span>S1B 多完成 14 组，越界从 5 次降至 0 次，仍错交 2 件。</span><strong>查看结果与 6 段回放</strong></a>
   <a href="l5.html" class="l5promo"><b>L5 连续抓取 · 128 对验证</b><span>成功率从 7.8% 升至 37.5%。3 次越界、1 次错交，初版未通过验收。</span><strong>查看消融与回放</strong></a>
+</details><section class="hero">
+    <div class="lead">
+      ${intro('早期任务回放　/　V1 · 64 组边界评测')}
+      <h2>机械臂如何执行指令？</h2>
+      <p>DeepSeek 根据语言指令调度 FR3 机械臂。观察它如何选择目标、移开遮挡物，以及遇到抓取失败时如何决策。</p>
+      <div class="stats"><div><strong>${passed}/${scored.length}</strong>成功 / 计分</div><div><strong>${count(scored,'delivered')}/${count(scored,'required')}</strong>正确交付</div><div><strong>${loops}</strong>决策循环</div></div>
+      <div class="lead-buttons">
+        <a href="${vLink(vHero)}" class="primary">${icon('play',15)}观看 L${vHero.level} 回放</a>
+        <a class="matrix-link" href="#/boundary">全部明细${icon('right',17)}</a>
+      </div>
+    </div>
+    <div class="reel-slot"></div>
+  </section>
   <section id="results">
     <div class="paper-head">
       <div><h2>决策边界测试</h2><p class="edition"></p></div>
