@@ -1,5 +1,7 @@
 # Harness RSI · 长程遮挡抓取
 
+[仿真 · E11 · 独立复验、密度迁移与仿真视觉闭环 · 仅限仿真](docs/experiments/e11-gpu-03/index.html)
+
 [仿真 · E9 · 恢复技能与风险判断的独立和联合修订 · 未晋升](docs/experiments/e9-gpu-03/index.html)
 
 [仿真 · Replica 02 同型抓取的失败记忆与试规划复验 · 未晋升](docs/experiments/replica-gpu-02/index.html)
