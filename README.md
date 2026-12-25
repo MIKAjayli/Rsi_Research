@@ -1,5 +1,7 @@
 # Harness RSI · 长程遮挡抓取
 
+[仿真 · E8 · 前瞻式抓取规划的独立检验 · 未晋升](docs/experiments/e8-gpu-03/index.html)
+
 [仿真 · E10 · 多轮技能修订的继承与重启对照 · 未晋升](docs/experiments/e10-gpu-03/index.html)
 
 [仿真 · E7 · 首件选择与交付后恢复的分支实验 · 诊断实验](docs/experiments/e7-gpu-03/index.html)

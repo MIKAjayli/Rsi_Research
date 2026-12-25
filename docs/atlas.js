@@ -194,6 +194,7 @@ function home(){
     </div>
     <div class="reel-slot"></div>
   </section>
+  <a href="experiments/e8-gpu-03/" class="l5promo"><b>E8 · 前瞻式抓取规划的独立检验</b><span>配对仿真整单验收 · 20 个样本/组 · 未晋升</span></a>
   <a href="experiments/e10-gpu-03/" class="l5promo"><b>E10 · 多轮技能修订的继承与重启对照</b><span>配对仿真整单验收 · 16 个样本/组 · 未晋升</span></a>
   <a href="experiments/e7-gpu-03/" class="l5promo"><b>E7 · 首件选择与交付后恢复的分支实验</b><span>配对仿真整单验收 · 12 个样本/组 · 诊断实验</span></a>
   <a href="experiments/e11-gpu-03/" class="l5promo"><b>E11 · 独立复验、密度迁移与仿真视觉闭环</b><span>配对仿真整单验收 · 24 个样本/组 · 仅限仿真</span></a>
