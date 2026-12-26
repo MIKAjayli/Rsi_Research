@@ -1,5 +1,7 @@
 # Harness RSI · 长程遮挡抓取
 
+[仿真 · E18 · 重复规划与移障可行性 · 未晋升](docs/experiments/e18-gpu-06/index.html)
+
 [仿真 · E17 · 双目标取件的调用预算与目标重新绑定 · 未晋升](docs/experiments/e17-gpu-05/index.html)
 
 [仿真 · E12–E16 · 双目标取件的恢复、技能修订与独立盲测 · 未晋升](docs/experiments/e12-e16-gpu-04/index.html)
