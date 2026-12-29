@@ -1,16 +1,16 @@
 # Harness RSI · 长程遮挡抓取
 
-[最新研究进度与证据边界](docs/progress.html) · E19–E123 已封存 105 轮，研究按用户要求暂停。E116 与 E118 的指定后件通路机制在预选首件分歧布局中得到独立复验；E123 联合恢复及 E120 跨型号检索未晋级。全部结论仅限仿真，尚未达到完整论文验证标准。
+[新版研究首页](docs/index.html)按三个主张说明**要验证什么、如何比较、目前结果**，并把配对视频放在对应的实验旁。[完整进度与匿名数据](docs/progress.html)记录分母、区间和负结果。E19–E123 已封存 105 轮，研究暂停于 E123；仅仿真，尚未达到完整论文验证标准。
 
-[四段最新配对仿真回放](docs/progress.html#replays)：E118 首件选择、E123 联合恢复的一胜一负，以及 E120 跨型号检索的安全负例。回放由封存运动数据离线渲染，静音、约三倍速。
+| 研究问题 | 关键实验与配对视频 | 当前结论 |
+|---|---|---|
+| H1 首件选择能否打开指定后件通路？ | [E116 首次确认](docs/experiments/e116-conditional-access/) · [E118 独立复验](docs/experiments/e118-conditional-replication/) | 限预选首件分歧布局，条件通路效应两轮通过；整单控制未晋级 |
+| H2 风险检查与恢复联合，是否优于串联？ | [E123 七组对照及一胜一负回放](docs/experiments/e123-joint-recovery/) | 预设主项未显著，安全门槛未过 |
+| H3 失败经验能否跨零件型号改善首抓？ | [E120 八规则对照及安全负例](docs/experiments/e120-cross-cad-retrieval/) | 未支持十九维检索改善首抓，出现新增越界 |
 
-[仿真 · E123 · 风险检查与恢复联合对照 · 未晋升](docs/experiments/e123-joint-recovery/index.html)
+[在线首页](https://mikajayli.github.io/Rsi_Research/) · [早期任务回放档案](docs/atlas.html) · [最新进度与视频](docs/progress.html)
 
-[仿真 · E120 · 跨型号经验检索 · 未晋升](docs/experiments/e120-cross-cad-retrieval/index.html)
-
-[仿真 · E118 · 指定后件通路独立复验 · 仅限仿真](docs/experiments/e118-conditional-replication/index.html)
-
-[仿真 · E116 · 指定后件通路首次确认 · 仅限仿真](docs/experiments/e116-conditional-access/index.html)
+## E0–E18 历史实验与早期任务库
 
 [仿真 · E18 · 重复规划与移障可行性 · 未晋升](docs/experiments/e18-gpu-06/index.html)
 
