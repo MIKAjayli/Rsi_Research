@@ -1,5 +1,15 @@
 # Harness RSI · 长程遮挡抓取
 
+[最新研究进度与证据边界](docs/progress.html) · E19–E123 已封存 105 轮，研究按用户要求暂停。E116 与 E118 的指定后件通路机制在预选首件分歧布局中得到独立复验；E123 联合恢复及 E120 跨型号检索未晋级。全部结论仅限仿真，尚未达到完整论文验证标准。
+
+[仿真 · E123 · 风险检查与恢复联合对照 · 未晋升](docs/experiments/e123-joint-recovery/index.html)
+
+[仿真 · E120 · 跨型号经验检索 · 未晋升](docs/experiments/e120-cross-cad-retrieval/index.html)
+
+[仿真 · E118 · 指定后件通路独立复验 · 仅限仿真](docs/experiments/e118-conditional-replication/index.html)
+
+[仿真 · E116 · 指定后件通路首次确认 · 仅限仿真](docs/experiments/e116-conditional-access/index.html)
+
 [仿真 · E18 · 重复规划与移障可行性 · 未晋升](docs/experiments/e18-gpu-06/index.html)
 
 [仿真 · E17 · 双目标取件的调用预算与目标重新绑定 · 未晋升](docs/experiments/e17-gpu-05/index.html)

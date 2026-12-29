@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Harness RSI 长程遮挡抓取仿真研究进度，汇总已复核的正负结果及证据边界。">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <title>研究进度与证据边界 · Harness RSI</title>
+  <style>
+    :root{color-scheme:light;font-family:Inter,MiSans,system-ui,sans-serif;color:#152c48;background:#f5f8fb}
+    *{box-sizing:border-box}body{margin:0;line-height:1.65}a{color:#2553b1}a:focus-visible{outline:3px solid #19a69b;outline-offset:3px}
+    .wrap{max-width:1050px;margin:auto;padding:0 24px}.top{background:#112846;color:white}.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:66px}.top a{color:white;text-decoration:none;font-weight:650}.top nav{display:flex;gap:20px;flex-wrap:wrap}.top nav a{font-size:14px}
+    .hero{background:#112846;color:white;padding:46px 0 62px}.ey{color:#86ded6;font-size:12px;font-weight:700;letter-spacing:.13em}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.2;max-width:740px;margin:12px 0 16px}.hero p{color:#dce8f4;max-width:800px;font-size:17px}.hero .meta{font-size:13px;color:#a9c0d9}
+    main{padding-bottom:75px}section{margin-top:38px}h2{font-size:24px;line-height:1.35;margin:0 0 15px}h3{font-size:19px;line-height:1.4;margin:0 0 8px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-32px;position:relative}.card{background:white;padding:22px;border:1px solid #dce5ef;border-radius:14px;box-shadow:0 8px 24px #1128460c}.card strong{display:block;font-size:26px;line-height:1.2;color:#0a746d;margin:9px 0}.card p{margin:0;font-size:14px;color:#40546c}.tag{font-size:12px;font-weight:700;color:#3756ae}
+    .notice{border-left:4px solid #b17820;background:#fff9ed;padding:15px 19px;border-radius:0 9px 9px 0}.notice p{margin:0}.table-wrap{overflow:auto;border:1px solid #dce5ef;border-radius:12px;background:white}table{width:100%;border-collapse:collapse;min-width:730px}th,td{padding:13px 14px;vertical-align:top;text-align:left;border-bottom:1px solid #e4ebf2}th{background:#eaf0f7;white-space:nowrap}tr:last-child td{border-bottom:0}td:first-child{font-weight:700;white-space:nowrap}td:nth-child(3){min-width:180px}.small{color:#4a5d72;font-size:14px}.downloads{display:flex;flex-wrap:wrap;gap:12px}.downloads a{display:inline-block;background:#e8eef8;padding:9px 13px;border-radius:8px;text-decoration:none;font-weight:650;font-size:14px}.downloads a:hover{text-decoration:underline}footer{border-top:1px solid #dce5ef;padding:24px 0;color:#53677b;font-size:13px}
+    @media(max-width:760px){.top .wrap{align-items:flex-start;flex-direction:column;padding-block:14px;gap:8px}.hero{padding:35px 0 58px}.cards{grid-template-columns:1fr}.card{padding:19px}section{margin-top:32px}}
+  </style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="./">← Harness RSI</a><nav aria-label="导航"><a href="./">实验首页</a><a href="#evidence">证据表</a><a href="#downloads">匿名数据</a></nav></div></header>
+<div class="hero"><div class="wrap"><div class="ey">RESEARCH STATUS · 2026-12-29</div><h1>长程遮挡抓取：研究进度与证据边界</h1><p>在可见物体标注的仿真中，研究首件选择、风险检查和失败恢复如何影响双目标订单。这里按预先定义的主项和安全门槛报告结果，保留未通过的候选。</p><p class="meta">E19–E123 已封存 105 轮；研究按用户指示暂停于 E123。未进行真机验证。</p></div></div>
+<main class="wrap">
+  <div class="cards" aria-label="当前结论">
+    <div class="card"><span class="tag">已独立复验 · 条件机制</span><strong>+58.00 / +58.33 pp</strong><p>E116 与 E118：首件分歧布局中，指定后件相对于六种参考型号的直抓通路增益。两轮各自通过主检验。</p></div>
+    <div class="card"><span class="tag">未晋级 · 整单控制</span><strong>57 / 64 对 53 / 64</strong><p>E123 主层：联合恢复 J 与串联 C 的合规整单。差值区间含零，且 J 比旧联合多一单滑移。</p></div>
+    <div class="card"><span class="tag">未验证 · 经验迁移</span><strong>40 / 48 对 44 / 48</strong><p>E120：十九维检索 U 与八维对照 G 的跨型号首动干净交付。主结果未改善，另有越界。</p></div>
+  </div>
+
+  <section><div class="notice"><p><strong>当前判定：</strong>指定后件通路的条件性机制获得确认和独立复验。整单控制、安全、风险检查与恢复的联合优越性，以及跨型号可执行经验继承，尚未一起达到论文所需的验证标准。以下结果只描述仿真和相应入选样本。</p></div></section>
+
+  <section id="evidence"><h2>关键实验与决定</h2><div class="table-wrap"><table><thead><tr><th>实验</th><th>样本与主比较</th><th>预设主结果</th><th>安全与解释</th><th>决定</th></tr></thead><tbody>
+    <tr><td><a href="experiments/e116-conditional-access/">E116 首次确认</a></td><td>50 个新首件分歧布局，四组 200 回合</td><td>指定通路净效应 +58.00 pp；95% 整批区间 +47.22 至 +70.63；p=0.00000572</td><td>联合整单 39/50，新增一次开爪卡滞；其他六型平均通路只提高 2 pp</td><td>机制通过，控制未晋级</td></tr>
+    <tr><td><a href="experiments/e118-conditional-replication/">E118 独立复验</a></td><td>不重合的 46 个布局，四组 184 回合</td><td>指定通路净效应 +58.33 pp；95% 整批区间 +44.03 至 +72.50；p=0.00003052</td><td>前瞻首动干净交付减少 4 单；联合整单 34/46，有一次丢件</td><td>机制复验通过，控制未晋级</td></tr>
+    <tr><td><a href="experiments/e120-cross-cad-retrieval/">E120 跨型号检索</a></td><td>48 个分歧布局，八规则共 102 条不同仿真作业</td><td>十九维检索首动 40/48，对照 44/48；差 −8.33 pp，区间 −18.75 至 +2.08；p=0.2891</td><td>整单 28/48 对 29/48；检索组多一次越界</td><td>未晋升</td></tr>
+    <tr><td><a href="experiments/e123-joint-recovery/">E123 联合恢复</a></td><td>主层 64 单，七组共 672 回合；另有两层各 16 单</td><td>J 对 C 合规 57/64 对 53/64；+6.25 pp，区间 0 至 +14.06；p=0.21875</td><td>J 比旧联合 T 多一单滑移；原动作报警漏报由 3 增至 14</td><td>未晋升</td></tr>
+  </tbody></table></div><p class="small">pp 为百分点。区间按密度内整批重抽，p 值按各实验封存的检验方法报告。不同实验的样本、指标和入选条件不同，不能把通过率直接相减。</p></section>
+
+  <section><h2>研究主张进度</h2><div class="table-wrap"><table><thead><tr><th>主张</th><th>已有证据</th><th>尚缺证据</th></tr></thead><tbody>
+    <tr><td>H1 首件与后件通路</td><td>E116、E118 在预选分歧布局中复现指定后件可直抓通路；E34、E38 支持成功暂存后的可抓性预测。</td><td>普通订单覆盖率低，通路不等于交付；整单安全收益和真实感知仍需验证。</td></tr>
+    <tr><td>H2 风险检查 × 恢复</td><td>E123 全部 96 单联合 J 合规 73，严格 62；主层有正向描述性差值。</td><td>J 对串联 C 的主项未显著且安全门槛未过；报警漏报增加。不能采用该控制候选。</td></tr>
+    <tr><td>H3 失败机制与继承迁移</td><td>E42、E47、E80、E93 的部分冻结预测器在限定仿真任务中改善预测。</td><td>E120 跨型号首动检索未改善；预测不等于可执行经验继承，缺独立整单复验。</td></tr>
+  </tbody></table></div></section>
+
+  <section id="downloads"><h2>公开数据与复核范围</h2><p>详情页提供按布局配对的匿名合规评分，以及越界、错交、循环三项事件。其他安全事件、区间和主项见对应摘要；没有上传原始轨迹、私有代码、模型权重或实拍。</p><div class="downloads"><a href="experiments/e116-conditional-access/results.csv">E116 匿名 CSV</a><a href="experiments/e118-conditional-replication/results.csv">E118 匿名 CSV</a><a href="experiments/e120-cross-cad-retrieval/results.csv">E120 匿名 CSV</a><a href="experiments/e123-joint-recovery/results.csv">E123 匿名 CSV</a></div><p class="small">E123 的主比较仅使用预设主层 64 单，详情页逐单表覆盖三个层共 96 单；E120 八规则的相同物理路径按冻结映射共用，不能将 384 条策略记录当作 384 个独立执行。所有结果来自带可见实例标注的仿真，无在线教师写入或真机实验。</p></section>
+</main>
+<footer><div class="wrap">Harness RSI · 仿真研究进度 · 最近整理 2026-12-29</div></footer>
+</body>
+</html>
